@@ -7,7 +7,7 @@
 
  > Los primeros lenguajes de programación surgieron por parte de Charles Babagge. Babbage era un profesor matemático de la universidad de Cambridge que a principios del siglo XIX predijo muchas de las teorías en las que se basan las actuales computadoras.
 > A continuacion presento una recopilacion de la evolucion de los lenguajes de programación a lo largo de la historia y como podran ser en un futuro.
-`https://github.com/drgranda4/fp-electronica-ejercicios-182/blob/master/2018-10-16%20(2).png?raw=true`
+![](https://github.com/drgranda4/fp-electronica-ejercicios-182/blob/master/2018-10-16%20(2).png?raw=true)
 
 ***
 
