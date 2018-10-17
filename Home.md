@@ -108,3 +108,50 @@ Javascript es un lenguaje de programación interpretado dialecto del estándar E
 ### Java
 ### 1995  
 El lenguaje de programación Java fue originalmente desarrollado por James Gosling de Sun Microsystems (la cual fue adquirida por la compañía Oracle) y publicado en 1995 como un componente fundamental de la plataforma Java de Sun Microsystems.
+
+
+***
+## 2. PSINT
+### Que se puede hacer con PSINT?
+> PSeInt es una herramienta para asistir a un estudiante en sus primeros pasos en programación. Mediante un simple e intuitivo pseudolenguaje en español (complementado con un editor de diagramas de flujo), le permite centrar su atención en los conceptos fundamentales de la algoritmia computacional, minimizando las dificultades propias de un lenguaje y proporcionando un entorno de trabajo con numerosas ayudas y recursos didácticos.
+
+## Ejemplo de PSINT
+### En el siguiente ejemplo se intenta caclular el promedio de 10 numeros, observa bien el codigo, copialo a Pseint y luego fijate si es correcto sino identifica los problemas y resuelvelos:
+### Proceso Promedio
+    `//Calcula el promedio de una lista de numeros`
+        `Escribir “Ingrese un numero:”;`
+        `Leer n;`
+        `Escribir “Ingrese un numero:”;`
+        `Leer n;`
+        `Escribir “Ingrese un numero:”;`
+        `Leer n;`
+        `Escribir “Ingrese un numero:”;`
+        `Leer n;`
+        `Escribir “Ingrese un numero:”;`
+        `Leer n;`
+        `Escribir “Ingrese un numero:”;`
+        `Leer n;`
+        `Escribir “Ingrese un numero:”;`
+        `Leer n;`
+        `Escribir “Ingrese un numero:”;`
+        `Leer n;`
+        `Escribir “Ingrese un numero:”;`
+        `Leer n;`
+        `Escribir “Ingrese un numero:”;`
+        `Leer n;`
+        
+        `//Declaro una variable promedio para asignarle el promedio`
+        `promedio<-n1+n2+n3+n4+n5+n6+n7+n8+n9+n10 / 10;`
+        
+        `//Muestro el promedio    `
+        `Escribir “El promedio es: “,promedio;`
+`FinProceso`
+
+
+## 3.TIPOS DE DATOS PRIMITIVOS EN PROGRAMACIÓN
+Los tipos de datos primitivos son conjuntos de valores simples procesados por operaciones definidas por el lenguaje de programación.
+Los tipos de datos estructurados son agrupaciones de tipos de datos simples procesados por operaciones definidas por el lenguaje de programación.
+Los tipos de datos definidos por el programador son manipulados por operaciones también definidas por el programador.
+Los tipos de datos primitivos frecuentemente incluyen los números enteros, los números reales, los carácteres, los datos lógicos y los apuntadores.
+Los valores de un tipo de datos se pueden convertir explícita o implícitamente en valores de otro tipo para realizar operaciones que los combinan.
+
