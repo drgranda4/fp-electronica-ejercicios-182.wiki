@@ -10,3 +10,4 @@
 ![](https://github.com/drgranda4/fp-electronica-ejercicios-182/blob/master/datos%20primitivos.jpg?raw=true)
 
 ### A continuación mostramos el mismo esquema en formato de tabla:
+
